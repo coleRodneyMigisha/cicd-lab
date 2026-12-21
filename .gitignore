@@ -5,3 +5,5 @@ dist/
 !.env.example
 *.log
 .DS_Store
+# univenv keeps its own pnpm lockfile locally; the repo uses package-lock.json (npm)
+pnpm-lock.yaml
